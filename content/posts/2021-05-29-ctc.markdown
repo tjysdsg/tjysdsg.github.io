@@ -7,7 +7,7 @@ math: true
 ---
 
 In this post, I'm writing down my thought process of understanding the math behind 
-Connectionist Temporal Classification (CTC) {% cite graves_ctc_2006 %}{% cite graves_ctc_2012 %}.
+Connectionist Temporal Classification (CTC) [[1, 2]](#bibliography).
 
 <!--more-->
 
@@ -374,4 +374,9 @@ TODO: complete this section
 
 # Bibliography
 
-{% bibliography --cited %}
+1. Alex Graves, Santiago Fernández, Faustino Gomez, and Jürgen Schmidhuber.
+   [Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks](https://doi.org/10.1145/1143844.1143891).
+   In *Proceedings of the 23rd International Conference on Machine Learning (ICML '06)*, pages 369–376. ACM Press, 2006.
+2. Alex Graves.
+   *Supervised Sequence Labelling with Recurrent Neural Networks*.
+   Studies in Computational Intelligence, vol. 385. Springer, 2012.
